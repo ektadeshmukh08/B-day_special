@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mayur ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+
+    <div id="hearts"></div>
+
+    <!-- Music -->
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <button id="musicBtn">
+        🎵
+    </button>
+
+    <!-- Landing Page -->
+
+    <section class="page landing">
+
+        <div class="glass">
+
+            <img src="mayur.png" class="heroImage">
+
+            <h1 id="typing"></h1>
+<!-- 
+            <p class="subtitle">
+                I made something really special just for you...
+            </p> -->
+
+            <div class="giftBox" onclick="nextPage()">
+
+                🎁
+
+            </div>
+
+            <p class="clickText">
+                Click the Gift Babyyy ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Story Section -->
+
+    <section class="page story hidden" id="story">
+
+        <!-- STORY 1 -->
+
+        <div class="storyCard fade">
+
+            <img src="couple1.png" class="storyImage">
+
+            <h2>✨ Once Upon A Time ✨</h2>
+
+            <p>
+
+                There was a boy...
+
+                who secretly admired a girl during Garba nights.
+
+                He loved her smile.
+
+                He loved her dance.
+
+                But the most beautiful thing about him...
+
+                was his dedication towards his dreams.
+
+                He was ready to do anything to achieve them.
+
+            </p>
+
+        </div>
+
+        <!-- STORY 2 -->
+
+        <div class="storyCard fade">
+
+            <img src="couple2.png" class="storyImage">
+
+            <h2>❤️ Aur Ek Pagal Si Ladki...</h2>
+
+            <p>
+
+                Aur ek ladki thi...
+
+                Jo usse pasand to karti thi...
+
+                Par kabhi himmat hi nahi karti thi bolne ki.
+
+                Jab usne propose kiya...
+
+                Tab usne mana kar diya.
+
+                Shayad us waqt usse samajh hi nahi tha...
+
+                ki uski life ka sabse beautiful chapter...
+
+                vo hi banoge.
+
+            </p>
+
+        </div>
+
+        <!-- STORY 3 -->
+
+        <div class="storyCard fade">
+
+            <img src="couple4.png" class="storyImage">
+
+            <h2>🌸 My Life Changed</h2>
+
+            <p>
+
+                Since you came into my life...
+
+                Everything became beautiful.
+
+                Every smile...
+
+                Every memory...
+
+                Every moment...
+
+                feels magical because of you.
+
+                I'm really lucky to have you.
+
+            </p>
+
+        </div>
+
+        <!-- STORY 5 -->
+
+        <div class="storyCard fade">
+
+            <img src="couple5.png" class="storyImage">
+
+            <h2>💕 Thank You</h2>
+
+            <p>
+
+                Thank you for being
+
+                Caring ❤️
+
+                Supportive 🤍
+
+                Protective 💙
+
+                Loving 💖
+
+                Understanding 🌸
+
+                You are honestly the best partner.
+
+            </p>
+
+        </div>
+
+        <!-- STORY 6 -->
+
+        <div class="storyCard fade">
+
+            <img src="couple6.png" class="storyImage">
+
+            <h2>💌 A Small Promise</h2>
+
+            <p>
+
+                Mayur...
+
+                Aaj ka din mere liye bohot special hai...
+
+                Kyuki aaj tumhara birthday hai.
+
+                Main hamesha tumhare saath rahungi.
+
+                And kabhi chor ke nhi jaungii mere babyy ko..
+
+                Hum dono milkar apne dreams complete karenge.
+
+                Tum bas aise hi haste rehna khush rehna...
+
+            </p>
+
+        </div>
+
+        <!-- NEXT BUTTON -->
+
+        <button class="nextBtn" onclick="birthdayPage()">
+
+            Continue ❤️
+
+        </button>
+
+    </section>
+
+    <!-- Birthday Page -->
+
+    <section class="page birthday hidden" id="birthday">
+
+        <div class="glass birthdayCard">
+
+            <h1 class="birthdayTitle">
+
+                🎂 Happy Birthday Babyyy 
+                
+
+            </h1>
+
+            <h2>
+
+                Mr. Hot Chocolate 🍫
+
+            </h2>
+
+            <p class="birthdayText">
+
+                Mere cute se...
+
+                Pyaare se...
+
+                Handsome se bande...
+
+                Hamesha khush raho.
+
+                Healthy raho.
+
+                Smile karte raho.
+
+                Bas aise hi mere saath hamesha rehna.
+
+                Love You Soo Much ❤️
+
+                Mere Forever ♾️
+
+                Mere Kuchu Puchuu 🥺❤️
+
+            </p>
+
+            <div class="kiss">
+
+                💋
+
+            </div>
+
+            <button onclick="startConfetti()">
+
+                Happyy Birthday Mayurr ❤️
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Confetti -->
+
+    <canvas id="confetti"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
